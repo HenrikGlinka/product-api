@@ -1,0 +1,34 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Auralic Aries G2.1 Streamer",
+            "Brand": "Auralic",
+            "price": 479900
+        },
+        {
+            "id": 2,
+            "name": "Cambridge Audio CXA81 Integrated Amplifier",
+            "Brand": "Cambridge Audio",
+            "price": 199900
+        },
+        {
+            "id": 3,
+            "name": "KEF LS50 Wireless II Speakers",
+            "Brand": "KEF",
+            "price": 249900
+        },
+        {
+            "id": 4,
+            "name": "Marantz PM8006 Integrated Amplifier",
+            "Brand": "Marantz",
+            "price": 149900
+        },
+        {
+            "id": 5,
+            "name": "NAD C 368 Integrated Amplifier",
+            "Brand": "NAD",
+            "price": 129900
+        }
+    ]
+}
